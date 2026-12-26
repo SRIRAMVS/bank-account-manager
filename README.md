@@ -4,6 +4,8 @@
 
 A console simulation for exploring how a database keeps balances and transaction histories consistent. Open accounts, deposit and withdraw money, transfer between accounts and inspect the ledger. Use fictional data only.
 
+[Simulate a transfer in your browser](https://sriramvs.github.io/SRIRAMVS/#bank) · [View the Java implementation](Bank.java)
+
 ## Try the demo
 
 Download [H2 2.3.232](https://repo.maven.apache.org/maven2/com/h2database/h2/2.3.232/h2-2.3.232.jar) into the project folder. With JDK 21, run the following command. The in-memory demo resets when you exit.
@@ -28,6 +30,8 @@ exit
 ```
 
 The last transfer fails because account 99 does not exist. Anu still has **₹749.50** and Raj has **₹200.50**.
+
+![Example H2 session showing a rejected transfer, final balances and Anu’s ledger.](example.png)
 
 ## Design
 
