@@ -1,0 +1,7 @@
+.env
+*.jar
+*.class
+__pycache__/
+.venv/
+*.csv
+!sample.csv
